@@ -30,6 +30,7 @@ A continuous journey of mastering Data Structures and Algorithms through LeetCod
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/MindTOMachineBR44/MindToMachine-Algorithms/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0005-longest-palindromic-substring](https://github.com/MINDTOMACHINES/MindToMachine-Algorithms/tree/main/0005-longest-palindromic-substring/) | Medium |
+| [0006-zigzag-conversion](https://github.com/MindTOMachineBR44/MindToMachine-Algorithms/tree/main/0006-zigzag-conversion/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
