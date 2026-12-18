@@ -21,6 +21,7 @@ A continuous journey of mastering Data Structures and Algorithms through LeetCod
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/MindTOMachineBR44/MindToMachine-Algorithms/tree/main/0002-add-two-numbers/) | Medium |
+| [0007-reverse-integer](https://github.com/MindTOMachineBR44/MindToMachine-Algorithms/tree/main/0007-reverse-integer/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
