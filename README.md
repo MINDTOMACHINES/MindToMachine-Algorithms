@@ -8,6 +8,7 @@ A continuous journey of mastering Data Structures and Algorithms through LeetCod
 | ------- | ------- |
 | [0001-two-sum](https://github.com/MindTOMachineBR44/MindToMachine-Algorithms/tree/main/0001-two-sum/) | Easy |
 | [0004-median-of-two-sorted-arrays](https://github.com/MindTOMachineBR44/MindToMachine-Algorithms/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/MindTOMachineBR44/MindToMachine-Algorithms/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -52,6 +53,7 @@ A continuous journey of mastering Data Structures and Algorithms through LeetCod
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/MINDTOMACHINES/MindToMachine-Algorithms/tree/main/0005-longest-palindromic-substring/) | Medium |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/MindTOMachineBR44/MindToMachine-Algorithms/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 ## Manacher
 | Problem Name | Difficulty |
 | ------- | ------- |
